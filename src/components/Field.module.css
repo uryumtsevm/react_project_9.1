@@ -1,0 +1,22 @@
+.field {
+	display: grid;
+	grid-template-columns: repeat(3, 80px);
+	grid-template-rows: repeat(3, 80px);
+	gap: 5px;
+}
+
+.cell {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	font-size: 2rem;
+	background: white;
+	border: 2px solid #ccc;
+	cursor: pointer;
+	user-select: none;
+	transition: background 0.2s;
+}
+
+.cell:hover {
+	background: #eaeaea;
+}
